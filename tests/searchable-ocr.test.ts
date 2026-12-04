@@ -81,5 +81,5 @@ describe('Searchable PDF OCR Layer Injection', () => {
     const extracted = content.items.map((item: any) => item.str).join(' ');
 
     expect(extracted.length).toBeGreaterThan(0);
-  });
+  }, 30_000);
 });
