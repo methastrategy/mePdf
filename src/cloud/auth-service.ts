@@ -63,7 +63,7 @@ class AuthService {
       }
     });
 
-    // Real-time synchronization across meCraft tabs and Web Hub
+    // Real-time synchronization across meApp tabs and Web Hub
     onAuthSessionChange((hubSession) => {
       if (hubSession) {
         this.applyHubSession(hubSession);
