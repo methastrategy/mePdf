@@ -252,7 +252,7 @@ describe('Desktop Studio Architecture & Tauri Integration', () => {
 
       const menuBar = new MenuBar(container, callbacks);
       expect(container.innerHTML).toContain('menubar-wrapper');
-      expect(container.innerHTML).toContain('meCraft');
+      expect(container.innerHTML).toContain('meApp');
       expect(container.innerHTML).toContain('STUDIO');
 
       // Test updating state to active document
@@ -503,7 +503,7 @@ describe('Desktop Studio Architecture & Tauri Integration', () => {
       canvas.setActivePage(null, 0, 0);
 
       expect(container.innerHTML).toContain('cockpit-startup-workbench');
-      expect(container.innerHTML).toContain('meCraft Studio Desktop');
+      expect(container.innerHTML).toContain('meApp Studio Desktop');
       expect(container.innerHTML).toContain('workbench-dropzone');
 
       // Click open file button in startup workbench

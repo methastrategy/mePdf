@@ -1016,9 +1016,9 @@ class MeCraftApp {
     if (hasPages) {
       const distinctNames = Array.from(new Set(this.pages.map((p) => p.docName)));
       const primaryDoc = distinctNames.length === 1 ? distinctNames[0] : `${distinctNames.length} Documents`;
-      void platformBridge.setWindowTitle(`${primaryDoc} — meCraft Studio`);
+      void platformBridge.setWindowTitle(`${primaryDoc} — meApp Studio`);
     } else {
-      void platformBridge.setWindowTitle('meCraft Studio');
+      void platformBridge.setWindowTitle('meApp Studio');
     }
 
     this.triggerAutoSave();
@@ -1617,7 +1617,7 @@ class MeCraftApp {
           me
         </div>
         <div>
-          <h4 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 0.25rem;">meCraft Studio</h4>
+          <h4 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 0.25rem;">meApp Studio</h4>
           <p style="font-size: 0.8rem; color: var(--text-muted); font-family: var(--font-mono);">
             Version 1.0.0 (${isTauri ? 'Native Windows Desktop' : 'Web PWA'})
           </p>
@@ -1637,7 +1637,7 @@ class MeCraftApp {
       <button class="btn btn-primary" id="modal-about-close">Close</button>
     `;
 
-    modal.open('ℹ️ About meCraft Studio', bodyHtml, footerHtml);
+    modal.open('ℹ️ About meApp Studio', bodyHtml, footerHtml);
     document.querySelector('#modal-about-close')?.addEventListener('click', () => modal.close());
   }
 
@@ -1844,7 +1844,7 @@ class MeCraftApp {
           subject: '',
           keywords: '',
           creator: '',
-          producer: 'meCraft Studio Pure Client-Side',
+          producer: 'meApp Studio Pure Client-Side',
         },
         true
       );
@@ -2304,7 +2304,7 @@ if ('serviceWorker' in navigator) {
       toast.show('New version available. Reload to update.', 'info');
     },
     onOfflineReady() {
-      toast.show('meCraft is ready for offline use!', 'success');
+      toast.show('meApp is ready for offline use!', 'success');
     },
   });
 }
