@@ -255,8 +255,8 @@ export class MenuBar {
     this.container.innerHTML = `
       <div class="menubar-wrapper" role="menubar" aria-label="Main Menu">
         <!-- Brand / Studio Tag -->
-        <div class="menubar-brand" title="meApp mePDF Studio Pro — Native Document Studio">
-          <span class="menubar-brand-badge" style="color: #60a5fa; font-weight: 700;">meApp mePDF</span>
+        <div class="menubar-brand" title="meApps mePDF Studio Pro — Native Document Studio">
+          <span class="menubar-brand-badge" style="color: #60a5fa; font-weight: 700;">meApps mePDF</span>
           <span class="menubar-studio-tag" style="background: rgba(59, 130, 246, 0.2); color: #93c5fd; border: 1px solid rgba(59, 130, 246, 0.3);">STUDIO</span>
         </div>
 
