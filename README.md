@@ -9,12 +9,12 @@
   <p>
     [![Status](https://img.shields.io/badge/Status-Active%20v1.0.4-10b981?style=for-the-badge)](https://mecrafts.vercel.app/mepdf/)
     <a href="https://mecrafts.vercel.app/mepdf/"><img src="https://img.shields.io/badge/Web%20Studio-Open%20App-6366f1?style=for-the-badge&logo=vercel&logoColor=white" alt="Web Studio" /></a>
-    <a href="https://github.com/methastrategy/meCraft"><img src="https://img.shields.io/badge/Portal-methastrategy%2FmeCraft-0f172a?style=for-the-badge&logo=github" alt="Portal" /></a>
+    <a href="https://github.com/methastrategy/meApp"><img src="https://img.shields.io/badge/Portal-methastrategy%2FmeCraft-0f172a?style=for-the-badge&logo=github" alt="Portal" /></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-eab308?style=for-the-badge" alt="MIT License" /></a>
   </p>
 </div>
 
-> **Active Production Studio:** Available on Web ([https://mecrafts.vercel.app/mepdf/](https://mecrafts.vercel.app/mepdf/)) and Windows (`mepdf.exe` via [meApp Releases](https://github.com/methastrategy/meCraft/releases)).
+> **Active Production Studio:** Available on Web ([https://mecrafts.vercel.app/mepdf/](https://mecrafts.vercel.app/mepdf/)) and Windows (`mepdf.exe` via [meApp Releases](https://github.com/methastrategy/meApp/releases)).
 
 ---
 
